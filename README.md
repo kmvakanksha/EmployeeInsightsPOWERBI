@@ -17,15 +17,15 @@ and provide actionable business insights.
 
 ## 🛠 Tools Used
 - Power BI  
-- Excel/CSV dataset  
+- Excel dataset  
 
 ## 📂 Repository Contents
 - **EmployeeInsights.pbix** → Full dashboard file  
 - **Dashboard_Screenshots/** → PNG snapshots of all 9 pages  
-- **sample_dataset.csv** (Optional) → Dataset for practice  
+- **hr-data.xlsx**  → Dataset for practice  
 
 ## 🚀 How to View
 - Download the `.pbix` file and open in Power BI Desktop  
-- Or browse the `Dashboard_Screenshots` folder for previews of all pages
+- Or browse the `Screenshots` folder for previews of all pages
 - Download the `.pbix` file and open in Power BI Desktop  
 - Or browse the `Dashboard_Screenshots` folder for previews of all pages
